@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+aiohttp
+opencv-python-headless
+ddddocr
+numpy
+requests
+flask
+gunicorn
